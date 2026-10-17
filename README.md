@@ -39,12 +39,12 @@ ceo, lexpredict (acquired 2018) · plus the lexnlp / openedgar / "gpt takes the 
 
 <!-- RECENT:START -->
 
+- [building nvidia drivers with clang/lto](https://michaelbommarito.com/wiki/programming/tools/nvidia-dkms-clang-lto) — *blog* · `2026-10-16`
 - [linux kernel cves by fix author, 2026](https://michaelbommarito.com/wiki/infosec/linux-kernel-cve-leaderboard-2026) — *blog* · `2026-10-08`
 - [gh200 setup for pytorch training (october 2026)](https://michaelbommarito.com/wiki/programming/tools/gh200-setup) — *blog* · `2026-10-04`
 - [crashing outlook with a nested s/mime email: cwe-674 in the shared windows mime engine](https://michaelbommarito.com/blog/outlook-smime-pkcs7-recursion-dos) — *blog* · `2026-09-25`
 - [broadcom ai semiconductor supply chain](https://michaelbommarito.com/wiki/ai-hardware/broadcom-supply-chain) — *blog* · `2026-09-08`
 - [cambricon technologies](https://michaelbommarito.com/wiki/ai-hardware/cambricon) — *blog* · `2026-09-08`
-- [china ai hardware decoupling notes](https://michaelbommarito.com/wiki/ai-hardware/china-ai-hardware-decoupling) — *blog* · `2026-09-08`
 
 <!-- RECENT:END -->
 
