@@ -1,6 +1,8 @@
-<a href="https://michaelbommarito.com">
-  <img src="./assets/header.svg" alt="mike bommarito — builder, researcher, educator, advisor" width="100%" />
+<a href="https://michaelbommarito.com/">
+  <img src="./assets/header.svg" alt="Michael J. Bommarito II (mike bommarito) — builder, researcher, educator, advisor" width="100%" />
 </a>
+
+**Michael J. Bommarito II** (mike) · [michaelbommarito.com](https://michaelbommarito.com/) · [about](https://michaelbommarito.com/about/) · [publications](https://michaelbommarito.com/publications/)
 
 #### what i think about
 
