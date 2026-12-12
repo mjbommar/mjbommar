@@ -41,12 +41,12 @@ ceo, lexpredict (acquired 2018) · plus the lexnlp / openedgar / "gpt takes the 
 
 <!-- RECENT:START -->
 
+- [what compiling the law actually looks like](https://michaelbommarito.com/blog/what-compiling-the-law-actually-looks-like) — *blog* · `2026-12-11`
 - [linux kernel cves by fix author, 2026](https://michaelbommarito.com/wiki/infosec/linux-kernel-cve-leaderboard-2026) — *blog* · `2026-12-08`
 - [what it would mean to compile the law](https://michaelbommarito.com/blog/compiling-the-law) — *blog* · `2026-12-07`
 - [Welcome to the Uninsurable Age of AI](https://michaelbommarito.com/blog/welcome-to-the-uninsurable-age-of-ai) — *blog* · `2026-12-06`
 - [building nvidia drivers with clang/lto](https://michaelbommarito.com/wiki/programming/tools/nvidia-dkms-clang-lto) — *blog* · `2026-10-16`
 - [gh200 setup for pytorch training (october 2026)](https://michaelbommarito.com/wiki/programming/tools/gh200-setup) — *blog* · `2026-10-04`
-- [crashing outlook with a nested s/mime email: cwe-674 in the shared windows mime engine](https://michaelbommarito.com/blog/outlook-smime-pkcs7-recursion-dos) — *blog* · `2026-09-25`
 
 <!-- RECENT:END -->
 
