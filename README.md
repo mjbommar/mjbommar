@@ -15,7 +15,7 @@ a few things i'm working on or have shipped recently:
 - **books** — *the math inside the machine* (how intelligence emerges from eleven simple operations) and *this is server country* (ai, power, and the remaking of rural america). [author page on amazon](https://www.amazon.com/stores/Michael-Bommarito/author/B0GFXQMWXH).
 - **[slopython](https://github.com/mjbommar/cpython)** — a "slop" experiment: iteratively evolving cpython with frontier llms to chase performance gains and see what breaks.
 - **[linux uml redesign](https://github.com/mjbommar/linux/tree/uml-redesign-plan)** — rebuilding the linux user-mode-linux kernel from scratch, with notes.
-- **[glaurung](https://github.com/mjbommar/glaurung)** — a new ghidra. modern, scriptable, less crufty.
+- **[glaurung](https://github.com/bommarito-consulting/glaurung)** — a new ghidra. modern, scriptable, less crufty.
 - **[nupunkt](https://github.com/alea-institute/nupunkt)** + **[charboundary](https://github.com/alea-institute/charboundary)** — fast, deterministic sentence boundary detection for legal text.
 - **[opengloss](https://github.com/mjbommar/opengloss-rs)** — open english lexical knowledge graph (537k senses, 9m semantic edges, generated end-to-end with llms in under a week for less than \$1k).
 - **[binary-30k](https://huggingface.co/datasets/mjbommar/binary-30k)** + **[binary-bpe tokenizers](https://github.com/mjbommar/binary-bpe)** — first heterogeneous binary-analysis dataset and tokenizers built for executables.
